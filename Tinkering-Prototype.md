@@ -1,6 +1,6 @@
 This prototype serves as a platform to try out software and hardware modifications.
 
-<img src="images/20180414_161749.jpg" width=300 alt="photo of prototype">
+<img src="images/20180414_161749.jpg" width=500 alt="photo of prototype">
 
 Diese Anleitung bezieht sich auf Version 3 der NodeMCU ([Hinweise zur Identifikation der NodeMCU Version](https://github.com/opendata-stuttgart/meta/wiki/Firmware-einspielen#identifizieren-der-version-des-nodemcu)). Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
   
@@ -10,7 +10,7 @@ Wichtig! Bei Verwendung des SDS011 unbedingt vor dem Zusammenbau die Firmware au
   
 Damit haben dann die Ausgänge definierte Pegel.  
   
-![Schaltplan SDS011 + DHT22](images/nodemcu-v3-circuit-sds011.jpg)
+<img alt="Schaltplan SDS011 + DHT22" src="images/nodemcu-v3-circuit-sds011.jpg" width=500>
 
 Optional, aber besser: DHT22-Pin1 (+) auch an 5V(VU an ESP), z.B. mit doppelt männlichem Dupont-Kabel auf VU Dupontbuchse hinten aufstecken (neben das Kabel, es ist eng und kann schwierig sein).
 
