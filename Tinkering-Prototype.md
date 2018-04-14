@@ -1,5 +1,7 @@
 This prototype serves as a platform to try out software and hardware modifications.
 
+<img src="images/20180414_161749.jpg" width=300 alt="photo of prototype">
+
 Diese Anleitung bezieht sich auf Version 3 der NodeMCU ([Hinweise zur Identifikation der NodeMCU Version](https://github.com/opendata-stuttgart/meta/wiki/Firmware-einspielen#identifizieren-der-version-des-nodemcu)). Für die Versionen 1 und 2 sind als VU und G die Anschlüsse VIN und GND neben dem MicroUSB-Anschluß zu nutzen.   
   
 Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 20 cm Länge (siehe Bestellliste).
