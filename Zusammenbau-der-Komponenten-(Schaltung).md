@@ -6,7 +6,7 @@ Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 2
   
 Damit haben dann die Ausgänge definierte Pegel.  
   
-![Schaltplan SDS011 + DHT22](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/files/nodemcu-v3-schaltplan-sds011.jpg)
+![Schaltplan SDS011 + DHT22](images/nodemcu-v3-circuit-sds011.jpg)
 
 Optional, aber besser: DHT22-Pin1 (+) auch an 5V(VU an ESP), z.B. mit doppelt männlichem Dupont-Kabel auf VU Dupontbuchse hinten aufstecken (neben das Kabel, es ist eng und kann schwierig sein).
 
