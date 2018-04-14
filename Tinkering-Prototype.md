@@ -1,0 +1,1 @@
+This prototype serves as a platform to try out software and hardware modifications.
