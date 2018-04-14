@@ -2,7 +2,7 @@ Diese Anleitung bezieht sich auf Version 3 der NodeMCU ([Hinweise zur Identifika
   
 Für die Montage der einzelnen Komponenten empfehlen sich Dupont-Kabel mit ca. 20 cm Länge (siehe Bestellliste).
  
-## WICHTIG !! Bei Verwendung des SDS011 unbedingt vor dem Zusammenbau die Firmware aufspielen !!  
+Wichtig! Bei Verwendung des SDS011 unbedingt vor dem Zusammenbau die Firmware aufspielen!
   
 Damit haben dann die Ausgänge definierte Pegel.  
   
@@ -11,18 +11,24 @@ Damit haben dann die Ausgänge definierte Pegel.
 Optional, aber besser: DHT22-Pin1 (+) auch an 5V(VU an ESP), z.B. mit doppelt männlichem Dupont-Kabel auf VU Dupontbuchse hinten aufstecken (neben das Kabel, es ist eng und kann schwierig sein).
 
 ### Anschluß SDS011  
-Pins sind von RECHTS nach LINKS nummeriert, beim Verbinden darauf achten, dass die Kabel wirklich auf den Pins stecken, da die meisten Dupont-Kabel auch "neben" die Pins passen  
-SDS011 Pin 1 -> Pin D1 / GPIO5  
-SDS011 Pin 2 -> Pin D2 / GPIO4  
-SDS011 Pin 3 -> GND  
-SDS011 Pin 4 -> unused  
-SDS011 Pin 5 -> VU (NodeMCU v3) / VIN (NodeMCU v1,v2)  
-SDS011 Pin 6 -> unused  
-SDS011 Pin 7 -> unused  
-  
+Pins sind von RECHTS nach LINKS nummeriert, beim Verbinden darauf achten, dass die Kabel wirklich auf den Pins stecken, da die meisten Dupont-Kabel auch "neben" die Pins passen
+
+| SDS011        |                                      |   
+|:--------------|-------------------------------------:|
+| SDS011 Pin 1  | Pin D1 / GPIO5                       |
+| SDS011 Pin 2  | Pin D2 / GPIO4                       |
+| SDS011 Pin 3  | GND                                  |
+| SDS011 Pin 4  | unused                               |
+| SDS011 Pin 5  | VU (NodeMCU v3) / VIN (NodeMCU v1,v2)|
+| SDS011 Pin 6  | unused                               |
+| SDS011 Pin 7  | unused                               |
+
 ### Anschluß des DHT22  
-Pins sind von LINKS nach RECHTS nummeriert, Vorderseite ist das "Gitter"  
-DHT22 Pin 1 -> Pin 3V3 (3.3V)  
-DHT22 Pin 2 -> Pin D7 (GPIO13)  
-DHT22 Pin 3 -> unused  
-DHT22 Pin 4 -> Pin GND  
+Pins sind von LINKS nach RECHTS nummeriert, Vorderseite ist das "Gitter"
+
+| DHT22      |                 |
+|:-----------|----------------:|
+| DHT22 Pin 1| Pin 3V3 (3.3V)  |
+| DHT22 Pin 2| Pin D7 (GPIO13) |
+| DHT22 Pin 3| unused          |
+| DHT22 Pin 4| Pin GND         |
